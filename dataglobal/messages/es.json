@@ -1,0 +1,238 @@
+{
+  "TopBar": {
+    "printEdition": "Edición impresa",
+    "podcast": "Podcast",
+    "newsletter": "Newsletter",
+    "about": "Sobre",
+    "login": "Ingresar",
+    "subscribe": "Suscribirse"
+  },
+  "Masthead": {
+    "tagline": "Datos & análisis · Política internacional · Sociedad civil"
+  },
+  "Nav": {
+    "panorama": "Panorama",
+    "energiaClima": "Energía & Clima",
+    "guerraPaz": "Guerra & Paz",
+    "economia": "Economía",
+    "terra": "Tierra",
+    "democracia": "Democracia",
+    "insights": "Insights",
+    "mapas": "Mapas",
+    "gerador": "Constructor"
+  },
+  "Ticker": {
+    "label": "Dato del día",
+    "items": [
+      "$2,3 billones en gasto militar en 2024 — récord histórico",
+      "120 millones de personas desplazadas a la fuerza",
+      "El 1% más rico posee el 45,6% de la riqueza global",
+      "72 países con deterioro democrático en 2024",
+      "2.200 millones sin acceso a agua potable segura",
+      "$733 mil millones perdidos por evasión fiscal en el Sur Global"
+    ]
+  },
+  "Footer": {
+    "description": "Datos sobre temas transnacionales para periodistas, investigadores, activistas y movimientos sociales. Acceso 100% gratuito.",
+    "col1Title": "Temas",
+    "col1Links": ["Energía & Clima", "Guerra & Paz", "Economía", "Tierra & Alimentación"],
+    "col2Title": "Plataforma",
+    "col2Links": ["Explorar", "Constructor de gráficos", "Metodología", "API"],
+    "col3Title": "Proyecto",
+    "col3Links": ["Sobre", "Fuentes", "Newsletter", "Contacto"],
+    "copyright": "© 2026 Internationalism · Creative Commons CC BY 4.0",
+    "openData": "Datos abiertos · Código abierto"
+  },
+  "Hero": {
+    "eyebrow": "Datos que importan · Análisis independiente",
+    "headline": "El mundo en datos.\nPara quienes necesitan\nentender.",
+    "subtext": "Infografías interactivas sobre poder, clima, guerra y democracia — producidas para periodistas, investigadores y sociedad civil.",
+    "ctaSubscribe": "Suscribirse ahora",
+    "ctaExplore": "Explorar datos →",
+    "stat1Value": "200+",
+    "stat1Label": "Infografías",
+    "stat2Value": "8",
+    "stat2Label": "Temas globales",
+    "stat3Value": "3",
+    "stat3Label": "Idiomas",
+    "news1Tag": "Guerra & Paz",
+    "news1Headline": "El gasto militar alcanza $2,3 billones — el mayor desde la Guerra Fría",
+    "news1Source": "SIPRI 2025",
+    "news2Tag": "Economía & Poder",
+    "news2Headline": "El 1% más rico concentra el 45,6% de toda la riqueza privada global",
+    "news2Source": "World Inequality Report",
+    "news3Tag": "Energía & Clima",
+    "news3Headline": "La temperatura global bate récord por 12° mes consecutivo en 2024",
+    "news3Source": "NASA GISS / NOAA",
+    "specialReportLabel": "Informe especial · Acceso exclusivo",
+    "specialReportText": "Suscríbase para acceder a informes detallados, datos completos y briefings mensuales.",
+    "specialReportCta": "Ver planes →"
+  },
+  "Home": {
+    "featuredLabel": "Destacados",
+    "featuredMore": "Ver todos →",
+    "militarySpend": "$2,3 bil",
+    "militarySpendDesc": "gasto militar mundial en 2024 — el mayor desde el fin de la Guerra Fría",
+    "militarySource": "SIPRI Military Expenditure Database, 2025",
+    "wealthTitle": "El 1% más rico tiene casi la mitad de la riqueza del planeta",
+    "wealthDesc": "En 2024, el percentil más acaudalado concentraba el 45,6% de toda la riqueza privada global.",
+    "mostRead": "Más leídos",
+    "browseByTheme": "Navegar por tema",
+    "latestPublications": "Últimas publicaciones",
+    "exploreAll": "Explorar todos →",
+    "bigNumberItems": [
+      { "color": "#2A6B3C", "label": "Tierra", "title": "El hambre crece por 5° año consecutivo", "value": "733 mil", "source": "FAO / WFP" },
+      { "color": "#1A4F8A", "label": "Futuros Públicos", "title": "Sin acceso a agua potable segura", "value": "2.200 mil", "source": "WHO/UNICEF" },
+      { "color": "#0A0A0A", "label": "Poder Corp.", "title": "Perdidos por evasión fiscal/año", "value": "$733 mil M", "source": "Tax Justice Network" },
+      { "color": "#C8102E", "label": "Guerra", "title": "Desplazados forzados — récord", "value": "120 mil", "source": "UNHCR 2024" }
+    ]
+  },
+  "Explorar": {
+    "searchPlaceholder": "Buscar infografías…",
+    "topicsLabel": "Temas",
+    "allTopics": "Todos los temas",
+    "chartTypeLabel": "Tipo de gráfico",
+    "allTypes": "Todos los tipos",
+    "noResults": "Sin resultados",
+    "noResultsHint": "Pruebe otros términos o elimine los filtros.",
+    "countSingular": "infografía",
+    "countPlural": "infografías",
+    "chartTypes": {
+      "HORIZONTAL_BAR": "Barras horizontales",
+      "AREA_TIMELINE": "Serie temporal",
+      "DONUT": "Donut / pastel",
+      "TREEMAP": "Treemap",
+      "CHOROPLETH": "Mapa coroplético",
+      "BUBBLE": "Burbuja / dispersión",
+      "STACKED_BAR": "Barras apiladas",
+      "WAFFLE": "Waffle",
+      "SLOPE": "Slope (antes/después)",
+      "BIG_NUMBER": "Número grande"
+    }
+  },
+  "Assinar": {
+    "pageTitle": "Suscripción Internationalism",
+    "headline": "Datos completos para quienes necesitan ir más a fondo.",
+    "subtext": "Acceda a informes especiales, briefings mensuales, casos en profundidad y los datos brutos detrás de cada infografía.",
+    "badge1": "Cancele cuando quiera",
+    "badge2": "Sin compromiso",
+    "badge3": "Pago seguro",
+    "mostPopular": "Más popular",
+    "whatIncludedTitle": "Qué está incluido",
+    "ctaHeadline": "Empiece hoy. Cancele cuando quiera.",
+    "ctaSubtext": "Sin contratos. Sin compromiso. Solo datos que importan.",
+    "ctaButton": "Suscribirse por $6/mes",
+    "plans": [
+      {
+        "name": "Gratuito",
+        "priceLabel": "$0",
+        "period": "siempre",
+        "cta": "Crear cuenta",
+        "features": [
+          { "label": "Acceso a infografías publicadas", "ok": true },
+          { "label": "Explorar por tema y tipo", "ok": true },
+          { "label": "Constructor de gráficos básico", "ok": true },
+          { "label": "Exportar en PNG y CSV", "ok": true },
+          { "label": "Informes especiales", "ok": false },
+          { "label": "Monthly Brief completo", "ok": false },
+          { "label": "Casos en profundidad", "ok": false },
+          { "label": "Descarga de datos brutos", "ok": false },
+          { "label": "Acceso a API", "ok": false }
+        ]
+      },
+      {
+        "name": "Suscriptor",
+        "priceLabel": "$6",
+        "period": "por mes",
+        "cta": "Suscribirse ahora",
+        "features": [
+          { "label": "Acceso a infografías publicadas", "ok": true },
+          { "label": "Explorar por tema y tipo", "ok": true },
+          { "label": "Constructor de gráficos completo", "ok": true },
+          { "label": "Exportar en PNG, CSV, PDF y SVG", "ok": true },
+          { "label": "Informes especiales", "ok": true },
+          { "label": "Monthly Brief completo", "ok": true },
+          { "label": "Casos en profundidad", "ok": true },
+          { "label": "Descarga de datos brutos", "ok": true },
+          { "label": "Acceso a API", "ok": false }
+        ]
+      },
+      {
+        "name": "Institucional",
+        "priceLabel": "$49",
+        "period": "por mes",
+        "cta": "Hablar con el equipo",
+        "features": [
+          { "label": "Todo del plan Suscriptor", "ok": true },
+          { "label": "Hasta 10 usuarios", "ok": true },
+          { "label": "Acceso completo a API", "ok": true },
+          { "label": "Datos brutos ilimitados", "ok": true },
+          { "label": "Informes personalizados", "ok": true },
+          { "label": "White-label para publicaciones", "ok": true },
+          { "label": "Soporte prioritario", "ok": true },
+          { "label": "Reunión mensual con analistas", "ok": true },
+          { "label": "Facturación anual con descuento", "ok": true }
+        ]
+      }
+    ],
+    "included": [
+      {
+        "title": "Informes especiales",
+        "desc": "Análisis en profundidad sobre temas emergentes — desde crisis climáticas hasta disputas de soberanía. Publicados mensualmente."
+      },
+      {
+        "title": "Monthly Brief",
+        "desc": "Resumen ejecutivo de los datos más relevantes del mes, con visualizaciones exclusivas y contexto editorial."
+      },
+      {
+        "title": "Casos en profundidad",
+        "desc": "Expedientes completos sobre conflictos, políticas y tendencias — con series históricas y fuentes primarias."
+      },
+      {
+        "title": "Datos brutos",
+        "desc": "Descarga de conjuntos de datos completos en CSV, XLSX y JSON — con metodología y notas de fuente."
+      }
+    ]
+  },
+  "Tema": {
+    "temaLabel": "Tema",
+    "availableCount": "{count} infografías disponibles",
+    "allInfographics": "Todas las infografías",
+    "comingSoon": "Próximamente"
+  },
+  "Infografico": {
+    "breadcrumbHome": "Inicio",
+    "fullData": "Datos completos",
+    "related": "Relacionados",
+    "inDevelopment": "Visualización en desarrollo"
+  },
+  "Gerador": {
+    "steps": ["Tipo", "Datos", "Personalizar", "Exportar"],
+    "step1Title": "Elija el tipo de gráfico",
+    "step2Title": "Ingresar datos",
+    "step3Title": "Personalizar",
+    "step4Title": "Exportar",
+    "pasteFromSheet": "Pegar desde hoja de cálculo (Tab/CSV)",
+    "colLabel": "Etiqueta",
+    "colValue": "Valor",
+    "colFlag": "Bandera",
+    "colUnit": "Unidad",
+    "addRow": "+ Agregar fila",
+    "back": "← Volver",
+    "continue": "Continuar →",
+    "exportTo": "Exportar →",
+    "fieldTitle": "Título",
+    "fieldSubtitle": "Subtítulo",
+    "fieldSource": "Fuente",
+    "mainColor": "Color principal",
+    "livePreview": "Vista previa",
+    "infographic": "Infografía",
+    "chartTypes": [
+      { "value": "HORIZONTAL_BAR", "label": "Barras horizontales", "desc": "Rankings, comparaciones entre países" },
+      { "value": "AREA_TIMELINE",  "label": "Serie temporal",      "desc": "Tendencias a lo largo del tiempo" },
+      { "value": "DONUT",          "label": "Donut / pastel",      "desc": "Composición de un todo (%)" },
+      { "value": "WAFFLE",         "label": "Waffle",              "desc": "Proporción visual intuitiva" },
+      { "value": "SLOPE",          "label": "Slope",               "desc": "Comparación dos períodos" }
+    ]
+  }
+}

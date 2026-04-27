@@ -1,0 +1,238 @@
+{
+  "TopBar": {
+    "printEdition": "Print edition",
+    "podcast": "Podcast",
+    "newsletter": "Newsletter",
+    "about": "About",
+    "login": "Sign in",
+    "subscribe": "Subscribe"
+  },
+  "Masthead": {
+    "tagline": "Data & analysis · International politics · Civil society"
+  },
+  "Nav": {
+    "panorama": "Overview",
+    "energiaClima": "Energy & Climate",
+    "guerraPaz": "War & Peace",
+    "economia": "Economy",
+    "terra": "Land",
+    "democracia": "Democracy",
+    "insights": "Insights",
+    "mapas": "Maps",
+    "gerador": "Builder"
+  },
+  "Ticker": {
+    "label": "Data of the day",
+    "items": [
+      "$2.3 trillion in military spending in 2024 — historic record",
+      "120 million forcibly displaced people worldwide",
+      "Top 1% holds 45.6% of global wealth",
+      "72 countries with democratic backsliding in 2024",
+      "2.2 billion without access to safe drinking water",
+      "$733 billion lost to tax evasion in the Global South"
+    ]
+  },
+  "Footer": {
+    "description": "Data on transnational issues for journalists, researchers, activists and social movements. 100% free access.",
+    "col1Title": "Topics",
+    "col1Links": ["Energy & Climate", "War & Peace", "Economy", "Land & Food"],
+    "col2Title": "Platform",
+    "col2Links": ["Explore", "Chart builder", "Methodology", "API"],
+    "col3Title": "Project",
+    "col3Links": ["About", "Sources", "Newsletter", "Contact"],
+    "copyright": "© 2026 Internationalism · Creative Commons CC BY 4.0",
+    "openData": "Open data · Open source"
+  },
+  "Hero": {
+    "eyebrow": "Data that matters · Independent analysis",
+    "headline": "The world in data.\nFor those who need\nto understand.",
+    "subtext": "Interactive infographics on power, climate, war and democracy — produced for journalists, researchers and civil society.",
+    "ctaSubscribe": "Subscribe now",
+    "ctaExplore": "Explore data →",
+    "stat1Value": "200+",
+    "stat1Label": "Infographics",
+    "stat2Value": "8",
+    "stat2Label": "Global topics",
+    "stat3Value": "3",
+    "stat3Label": "Languages",
+    "news1Tag": "War & Peace",
+    "news1Headline": "Military spending hits $2.3 trillion — highest since the Cold War",
+    "news1Source": "SIPRI 2025",
+    "news2Tag": "Economy & Power",
+    "news2Headline": "The top 1% holds 45.6% of all private global wealth",
+    "news2Source": "World Inequality Report",
+    "news3Tag": "Energy & Climate",
+    "news3Headline": "Global temperature breaks record for the 12th consecutive month in 2024",
+    "news3Source": "NASA GISS / NOAA",
+    "specialReportLabel": "Special Report · Exclusive access",
+    "specialReportText": "Subscribe to access in-depth reports, complete data and monthly briefings.",
+    "specialReportCta": "See plans →"
+  },
+  "Home": {
+    "featuredLabel": "Featured",
+    "featuredMore": "See all →",
+    "militarySpend": "$2.3T",
+    "militarySpendDesc": "global military spending in 2024 — highest since the end of the Cold War",
+    "militarySource": "SIPRI Military Expenditure Database, 2025",
+    "wealthTitle": "The top 1% holds nearly half the planet's wealth",
+    "wealthDesc": "In 2024, the wealthiest percentile concentrated 45.6% of all global private wealth.",
+    "mostRead": "Most read",
+    "browseByTheme": "Browse by topic",
+    "latestPublications": "Latest publications",
+    "exploreAll": "Explore all →",
+    "bigNumberItems": [
+      { "color": "#2A6B3C", "label": "Land", "title": "Hunger grows for the 5th consecutive year", "value": "733M", "source": "FAO / WFP" },
+      { "color": "#1A4F8A", "label": "Public Futures", "title": "Without access to safe drinking water", "value": "2.2B", "source": "WHO/UNICEF" },
+      { "color": "#0A0A0A", "label": "Corp. Power", "title": "Lost to tax evasion per year", "value": "$733B", "source": "Tax Justice Network" },
+      { "color": "#C8102E", "label": "War", "title": "Forcibly displaced — record high", "value": "120M", "source": "UNHCR 2024" }
+    ]
+  },
+  "Explorar": {
+    "searchPlaceholder": "Search infographics…",
+    "topicsLabel": "Topics",
+    "allTopics": "All topics",
+    "chartTypeLabel": "Chart type",
+    "allTypes": "All types",
+    "noResults": "No results",
+    "noResultsHint": "Try different terms or remove filters.",
+    "countSingular": "infographic",
+    "countPlural": "infographics",
+    "chartTypes": {
+      "HORIZONTAL_BAR": "Horizontal bars",
+      "AREA_TIMELINE": "Time series",
+      "DONUT": "Donut / pie",
+      "TREEMAP": "Treemap",
+      "CHOROPLETH": "Choropleth map",
+      "BUBBLE": "Bubble / scatter",
+      "STACKED_BAR": "Stacked bars",
+      "WAFFLE": "Waffle",
+      "SLOPE": "Slope (before/after)",
+      "BIG_NUMBER": "Big number"
+    }
+  },
+  "Assinar": {
+    "pageTitle": "Internationalism Subscription",
+    "headline": "Complete data for those who need to go deeper.",
+    "subtext": "Access special reports, monthly briefings, in-depth cases and the raw data behind every infographic.",
+    "badge1": "Cancel anytime",
+    "badge2": "No commitment",
+    "badge3": "Secure payment",
+    "mostPopular": "Most popular",
+    "whatIncludedTitle": "What's included",
+    "ctaHeadline": "Start today. Cancel anytime.",
+    "ctaSubtext": "No contracts. No commitment. Just data that matters.",
+    "ctaButton": "Subscribe for $6/month",
+    "plans": [
+      {
+        "name": "Free",
+        "priceLabel": "$0",
+        "period": "forever",
+        "cta": "Create account",
+        "features": [
+          { "label": "Access to published infographics", "ok": true },
+          { "label": "Browse by topic and type", "ok": true },
+          { "label": "Basic chart builder", "ok": true },
+          { "label": "Export as PNG and CSV", "ok": true },
+          { "label": "Special Reports", "ok": false },
+          { "label": "Full Monthly Brief", "ok": false },
+          { "label": "In-Depth Cases", "ok": false },
+          { "label": "Raw data download", "ok": false },
+          { "label": "API access", "ok": false }
+        ]
+      },
+      {
+        "name": "Subscriber",
+        "priceLabel": "$6",
+        "period": "per month",
+        "cta": "Subscribe now",
+        "features": [
+          { "label": "Access to published infographics", "ok": true },
+          { "label": "Browse by topic and type", "ok": true },
+          { "label": "Full chart builder", "ok": true },
+          { "label": "Export as PNG, CSV, PDF and SVG", "ok": true },
+          { "label": "Special Reports", "ok": true },
+          { "label": "Full Monthly Brief", "ok": true },
+          { "label": "In-Depth Cases", "ok": true },
+          { "label": "Raw data download", "ok": true },
+          { "label": "API access", "ok": false }
+        ]
+      },
+      {
+        "name": "Institutional",
+        "priceLabel": "$49",
+        "period": "per month",
+        "cta": "Talk to our team",
+        "features": [
+          { "label": "Everything in Subscriber", "ok": true },
+          { "label": "Up to 10 users", "ok": true },
+          { "label": "Full API access", "ok": true },
+          { "label": "Unlimited raw data", "ok": true },
+          { "label": "Custom reports", "ok": true },
+          { "label": "White-label for publishers", "ok": true },
+          { "label": "Priority support", "ok": true },
+          { "label": "Monthly call with analysts", "ok": true },
+          { "label": "Annual billing discount", "ok": true }
+        ]
+      }
+    ],
+    "included": [
+      {
+        "title": "Special Reports",
+        "desc": "In-depth analysis on emerging issues — from climate crises to sovereignty disputes. Published monthly."
+      },
+      {
+        "title": "Monthly Brief",
+        "desc": "Executive summary of the most relevant data of the month, with exclusive visualizations and editorial context."
+      },
+      {
+        "title": "In-Depth Cases",
+        "desc": "Complete dossiers on conflicts, policies and trends — with historical series and primary sources."
+      },
+      {
+        "title": "Raw data",
+        "desc": "Download complete datasets in CSV, XLSX and JSON — with methodology and source notes."
+      }
+    ]
+  },
+  "Tema": {
+    "temaLabel": "Topic",
+    "availableCount": "{count} infographics available",
+    "allInfographics": "All infographics",
+    "comingSoon": "Coming soon"
+  },
+  "Infografico": {
+    "breadcrumbHome": "Home",
+    "fullData": "Full data",
+    "related": "Related",
+    "inDevelopment": "Visualization in development"
+  },
+  "Gerador": {
+    "steps": ["Type", "Data", "Customize", "Export"],
+    "step1Title": "Choose chart type",
+    "step2Title": "Enter data",
+    "step3Title": "Customize",
+    "step4Title": "Export",
+    "pasteFromSheet": "Paste from spreadsheet (Tab/CSV)",
+    "colLabel": "Label",
+    "colValue": "Value",
+    "colFlag": "Flag",
+    "colUnit": "Unit",
+    "addRow": "+ Add row",
+    "back": "← Back",
+    "continue": "Continue →",
+    "exportTo": "Export →",
+    "fieldTitle": "Title",
+    "fieldSubtitle": "Subtitle",
+    "fieldSource": "Source",
+    "mainColor": "Main color",
+    "livePreview": "Live preview",
+    "infographic": "Infographic",
+    "chartTypes": [
+      { "value": "HORIZONTAL_BAR", "label": "Horizontal bars", "desc": "Rankings, country comparisons" },
+      { "value": "AREA_TIMELINE",  "label": "Time series",     "desc": "Trends over time" },
+      { "value": "DONUT",          "label": "Donut / pie",     "desc": "Composition of a whole (%)" },
+      { "value": "WAFFLE",         "label": "Waffle",          "desc": "Intuitive visual proportion" },
+      { "value": "SLOPE",          "label": "Slope",           "desc": "Two-period comparison" }
+    ]
+  }
+}
